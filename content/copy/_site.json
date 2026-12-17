@@ -2,6 +2,12 @@
  "page": "_site",
  "items": [
   {
+   "id": "803cd8693a",
+   "where": "a",
+   "original": "12 Days of Holidaze · See the offers →",
+   "text": "12 Days of Holidaze · See the offers →"
+  },
+  {
    "id": "38f1902b9b",
    "where": "span",
    "original": "New client?",
@@ -476,6 +482,12 @@
    "text": "Packages"
   },
   {
+   "id": "426960f598",
+   "where": "a",
+   "original": "Promotions",
+   "text": "Promotions"
+  },
+  {
    "id": "e0fd5ae20a",
    "where": "button",
    "original": "New Here",
@@ -566,7 +578,7 @@
    "text": "Packages"
   },
   {
-   "id": "426960f598",
+   "id": "e83085b1f7",
    "where": "text",
    "original": "Promotions",
    "text": "Promotions"
@@ -920,7 +932,7 @@
    "text": "Packages"
   },
   {
-   "id": "e83085b1f7",
+   "id": "0c15c746ad",
    "where": "a",
    "original": "Promotions",
    "text": "Promotions"

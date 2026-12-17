@@ -920,3 +920,48 @@ body.chat-open .chat-panel { opacity: 1; transform: none; pointer-events: auto; 
 .cookie-actions{display:flex;gap:10px;flex-wrap:wrap}.cookie-actions button{padding:11px 15px;min-height:44px;border-radius:999px;border:1px solid var(--line-strong);font-size:12px;font-weight:600;color:var(--deep);background:#fff}.cookie-actions [data-choice="allow"]{background:var(--teal);border-color:var(--teal)}
 [data-cookie-preferences]{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 @media(max-width:820px){.cookie-notice{bottom:80px;left:12px;width:calc(100vw - 24px);padding:18px}}
+
+/* Seasonal offer calendar, using the existing brand typography and colors. */
+#hz-banner[hidden],#hz-regular[hidden],#holidaze [hidden],#holidaze[hidden],#holidaze-lounges[hidden],
+#holidaze:not([hidden]) + .hero {display:none}
+#hz-regular:not([hidden]) {display:inline}
+@media(min-width:1181px) and (max-width:1370px){.header-phone{display:none}.nav-desktop{gap:2px}.nav-desktop>a,.nav-desktop .nav-item>a{padding-inline:6px}}
+#holidaze{background:#fffbf6;color:var(--deep);padding:calc(var(--head-h) + var(--util-h) + 3vw) 0 48px}
+#holidaze .wrap{max-width:1300px}
+.hz-top{display:grid;grid-template-columns:46% 54%;align-items:center;padding-bottom:36px}
+.hz-top h1{font:700 clamp(46px,6vw,86px)/1.01 var(--font-display);letter-spacing:-.055em}
+.hz-top .brush{display:block;font-size:1.37em;line-height:1.25;margin-left:.02em;color:var(--teal-ink)}
+.hz-top p{font-weight:600;margin:14px 0 24px;font-size:clamp(16px,1.55vw,22px)}
+.hz-photo{position:relative}
+.hz-photo img{width:100%;aspect-ratio:1.55;object-fit:cover;object-position:50% 45%;border-radius:55% 55% 0 0 / 85% 85% 0 0}
+.hz-photo:before,.hz-photo:after {content:"✦";color:white;position:absolute;line-height:1;font-size:clamp(48px,6vw,96px);top:17%;left:9%;text-shadow:0 0 15px #05727a45}
+.hz-photo:after{top:48%;left:91%;font-size:46px}
+.hz-offer,#hz-schedule,#holidaze-calls,#holidaze-lounges{scroll-margin-top:calc(var(--head-h) + var(--util-h) + 18px)}
+.hz-offer{display:grid;grid-template-columns:16% 1fr auto;gap:24px;align-items:center;padding:24px 28px;border-bottom:1px solid #aecbc9}
+.hz-offer h3,#holidaze .hz-offer time{font:700 clamp(19px,1.7vw,25px)/1.25 var(--font-display);color:inherit;letter-spacing:-.02em}
+.hz-offer>div{padding-left:24px;border-left:1px solid #8caead}
+.hz-offer p{font-size:16px;margin-top:4px;color:inherit;line-height:1.45}
+.hz-offer a,#holidaze-lounges a,.hz-places a{color:var(--teal-deep);font-weight:700}
+.hz-offer a:hover,.hz-places a:hover,#holidaze-lounges a:hover{text-decoration:underline}
+.hz-today{color:white;background:var(--deep);border-radius:16px;border:0}
+.hz-today a{color:var(--aqua)}
+#hz-past summary{cursor:pointer;font-weight:650;padding:20px 0}
+#hz-past .hz-offer{opacity:.75}
+.hz-terms{font-size:14px;padding:10px 0 24px}
+#holidaze-calls h2,#holidaze-lounges h2{font-size:clamp(26px,3.5vw,42px);margin:20px 0 12px}
+.hz-places{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin-top:18px}
+.hz-places a{background:white;padding:16px;border:1px solid var(--line-strong);border-radius:13px}
+.hz-places span{display:block;font-size:15px;font-weight:500}
+#holidaze-lounges{padding-block:28px}
+@media(max-width:800px){
+ .hz-top{grid-template-columns:1fr;gap:22px;text-align:center;padding:24px 0}
+ .hz-top .brush{line-height:1.12}
+ .hz-top h1{font-size:clamp(52px,12vw,68px)}
+ .hz-photo img{max-height:290px}
+ .hz-offer{grid-template-columns:1fr;gap:8px;padding:20px 14px}
+ .hz-offer>div{border:none;padding:0}
+ #holidaze .hz-offer time{font-size:16px}
+ .hz-today time{color:var(--aqua)}
+}
+
+main.hz-in-season .cta-band:has(a[href*="EgiftApp"]){display:none}
