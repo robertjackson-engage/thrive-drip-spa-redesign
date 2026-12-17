@@ -8,98 +8,488 @@
    "text": "Monthly Promotions | ThrIVe Drip Spa"
   },
   {
-   "id": "e54afbcd0e",
+   "id": "4153def0d9",
    "where": "Search-engine description",
-   "original": "This month's offers at ThrIVe Drip Spa — 25% off your first IV, free Benadryl with the Migraine Drip, and more.",
-   "text": "This month's offers at ThrIVe Drip Spa — 25% off your first IV, free Benadryl with the Migraine Drip, and more."
+   "original": "Find this month’s ThrIVe Drip Spa specials and book a visit at a participating lounge.",
+   "text": "Find this month’s ThrIVe Drip Spa specials and book a visit at a participating lounge."
+  },
+  {
+   "id": "e188eb8514",
+   "where": "h1",
+   "original": "12 Days of",
+   "text": "12 Days of"
+  },
+  {
+   "id": "9517b23a4e",
+   "where": "span · 12 Days of",
+   "original": "Holidaze",
+   "text": "Holidaze"
+  },
+  {
+   "id": "bb7b2691ea",
+   "where": "p · 12 Days of",
+   "original": "December 12–23 · A new offer each day.",
+   "text": "December 12–23 · A new offer each day."
+  },
+  {
+   "id": "25cf5f8d03",
+   "where": "a · 12 Days of",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "52db5a9a96",
+   "where": "time · 12 Days of",
+   "original": "Dec 12",
+   "text": "Dec 12"
+  },
+  {
+   "id": "68a2734f92",
+   "where": "h3 · 12 Days of",
+   "original": "Four complimentary EDGE sessions",
+   "text": "Four complimentary EDGE sessions"
+  },
+  {
+   "id": "6852e8d6a9",
+   "where": "p · Four complimentary EDGE sessions",
+   "original": "Purchase an Emsculpt NEO abdominal package and receive four EDGE sessions at no charge.",
+   "text": "Purchase an Emsculpt NEO abdominal package and receive four EDGE sessions at no charge."
+  },
+  {
+   "id": "46aeda2ddb",
+   "where": "a · Four complimentary EDGE sessions",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "e6127c8616",
+   "where": "time · Four complimentary EDGE sessions",
+   "original": "Dec 13",
+   "text": "Dec 13"
+  },
+  {
+   "id": "2a19127f0d",
+   "where": "h3 · Four complimentary EDGE sessions",
+   "original": "Save on drip and shot packages",
+   "text": "Save on drip and shot packages"
+  },
+  {
+   "id": "30b84edf26",
+   "where": "p · Save on drip and shot packages",
+   "original": "Members save 20% on all drip and shot or booster packages. Non-members save 15%.",
+   "text": "Members save 20% on all drip and shot or booster packages. Non-members save 15%."
+  },
+  {
+   "id": "d30554fd33",
+   "where": "a · Save on drip and shot packages",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "3c3c1f1889",
+   "where": "time · Save on drip and shot packages",
+   "original": "Dec 14",
+   "text": "Dec 14"
+  },
+  {
+   "id": "e581361805",
+   "where": "h3 · Save on drip and shot packages",
+   "original": "25% off NAD+ shots",
+   "text": "25% off NAD+ shots"
+  },
+  {
+   "id": "9b47a545b2",
+   "where": "p · 25% off NAD+ shots",
+   "original": "Save 25% on all NAD+ shots on December 14.",
+   "text": "Save 25% on all NAD+ shots on December 14."
+  },
+  {
+   "id": "e1021d54eb",
+   "where": "a · 25% off NAD+ shots",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "d964c29e98",
+   "where": "time · 25% off NAD+ shots",
+   "original": "Dec 15",
+   "text": "Dec 15"
+  },
+  {
+   "id": "18f0bd6367",
+   "where": "h3 · 25% off NAD+ shots",
+   "original": "Bring a friend and both save 40%",
+   "text": "Bring a friend and both save 40%"
+  },
+  {
+   "id": "7e239d6a16",
+   "where": "p · Bring a friend and both save 40%",
+   "original": "Come in together and each receive 40% off your IV.",
+   "text": "Come in together and each receive 40% off your IV."
+  },
+  {
+   "id": "043962b213",
+   "where": "a · Bring a friend and both save 40%",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "52c740489e",
+   "where": "time · Bring a friend and both save 40%",
+   "original": "Dec 16",
+   "text": "Dec 16"
+  },
+  {
+   "id": "c71e1cd1e5",
+   "where": "h3 · Bring a friend and both save 40%",
+   "original": "An IV to give to someone you love",
+   "text": "An IV to give to someone you love"
+  },
+  {
+   "id": "0ab1cb9846",
+   "where": "p · An IV to give to someone you love",
+   "original": "Purchase a membership on December 16. After three months, receive a complimentary IV to give to a friend or family member.",
+   "text": "Purchase a membership on December 16. After three months, receive a complimentary IV to give to a friend or family member."
+  },
+  {
+   "id": "4bf1684687",
+   "where": "a · An IV to give to someone you love",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "6fa84bfb94",
+   "where": "time · An IV to give to someone you love",
+   "original": "Dec 17",
+   "text": "Dec 17"
+  },
+  {
+   "id": "f62a41a306",
+   "where": "h3 · An IV to give to someone you love",
+   "original": "Basic boosters $20 · Premium boosters $30",
+   "text": "Basic boosters $20 · Premium boosters $30"
+  },
+  {
+   "id": "6cad129ff1",
+   "where": "p · Basic boosters $20 · Premium boosters $30",
+   "original": "Choose a basic booster for $20 or a premium booster for $30 during your visit.",
+   "text": "Choose a basic booster for $20 or a premium booster for $30 during your visit."
+  },
+  {
+   "id": "dd0eafca7f",
+   "where": "a · Basic boosters $20 · Premium boosters $30",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "006651f975",
+   "where": "time · Basic boosters $20 · Premium boosters $30",
+   "original": "Dec 18",
+   "text": "Dec 18"
+  },
+  {
+   "id": "b0355ec376",
+   "where": "h3 · Basic boosters $20 · Premium boosters $30",
+   "original": "Member appreciation",
+   "text": "Member appreciation"
+  },
+  {
+   "id": "549914d92d",
+   "where": "p · Member appreciation",
+   "original": "Members can stop by for a complimentary B12 shot on December 18.",
+   "text": "Members can stop by for a complimentary B12 shot on December 18."
+  },
+  {
+   "id": "dac386c5a9",
+   "where": "a · Member appreciation",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "f567e389c5",
+   "where": "time · Member appreciation",
+   "original": "Dec 19",
+   "text": "Dec 19"
+  },
+  {
+   "id": "53bcaa6533",
+   "where": "h3 · Member appreciation",
+   "original": "Holiday party",
+   "text": "Holiday party"
+  },
+  {
+   "id": "3a05949a69",
+   "where": "p · Holiday party",
+   "original": "Join us for light bites, champagne and 20% off services. Call your lounge for party hours.",
+   "text": "Join us for light bites, champagne and 20% off services. Call your lounge for party hours."
+  },
+  {
+   "id": "c37950e14d",
+   "where": "a · Holiday party",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "0c7a99f58e",
+   "where": "time · Holiday party",
+   "original": "Dec 20",
+   "text": "Dec 20"
+  },
+  {
+   "id": "a2a097a008",
+   "where": "h3 · Holiday party",
+   "original": "Gift card bonus",
+   "text": "Gift card bonus"
+  },
+  {
+   "id": "da15bac345",
+   "where": "p · Gift card bonus",
+   "original": "Buy a $100 gift card and get $30 extra, or buy a $200 gift card and get $40 extra. Call your lounge to purchase.",
+   "text": "Buy a $100 gift card and get $30 extra, or buy a $200 gift card and get $40 extra. Call your lounge to purchase."
+  },
+  {
+   "id": "c01fe62589",
+   "where": "a · Gift card bonus",
+   "original": "Call a lounge →",
+   "text": "Call a lounge →"
+  },
+  {
+   "id": "0244efe7aa",
+   "where": "time · Gift card bonus",
+   "original": "Dec 21",
+   "text": "Dec 21"
+  },
+  {
+   "id": "313f47eeb9",
+   "where": "h3 · Gift card bonus",
+   "original": "Drip packages for non-members",
+   "text": "Drip packages for non-members"
+  },
+  {
+   "id": "0c47839b0f",
+   "where": "p · Drip packages for non-members",
+   "original": "Choose four drips for $640 or ten for $1,500. This offer is for non-members only.",
+   "text": "Choose four drips for $640 or ten for $1,500. This offer is for non-members only."
+  },
+  {
+   "id": "35d2623a0e",
+   "where": "a · Drip packages for non-members",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "51a5330ed3",
+   "where": "time · Drip packages for non-members",
+   "original": "Dec 22",
+   "text": "Dec 22"
+  },
+  {
+   "id": "16e9c4defa",
+   "where": "h3 · Drip packages for non-members",
+   "original": "Choose a complimentary shot",
+   "text": "Choose a complimentary shot"
+  },
+  {
+   "id": "d59984d4cd",
+   "where": "p · Choose a complimentary shot",
+   "original": "Enjoy a complimentary shot of your choice. Only members can select the 50 mg NAD+ shot.",
+   "text": "Enjoy a complimentary shot of your choice. Only members can select the 50 mg NAD+ shot."
+  },
+  {
+   "id": "c319403c16",
+   "where": "a · Choose a complimentary shot",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "c2b754d19c",
+   "where": "time · Choose a complimentary shot",
+   "original": "Dec 23",
+   "text": "Dec 23"
+  },
+  {
+   "id": "cd73dd36fa",
+   "where": "h3 · Choose a complimentary shot",
+   "original": "A $25 head start on the new year",
+   "text": "A $25 head start on the new year"
+  },
+  {
+   "id": "6e0731949a",
+   "where": "p · A $25 head start on the new year",
+   "original": "Prebook a new year appointment on December 23 and receive $25 in account credit. Credit is valid for 60 days.",
+   "text": "Prebook a new year appointment on December 23 and receive $25 in account credit. Credit is valid for 60 days."
+  },
+  {
+   "id": "b45b004fde",
+   "where": "a · A $25 head start on the new year",
+   "original": "Book now →",
+   "text": "Book now →"
+  },
+  {
+   "id": "95e9772d6f",
+   "where": "summary · A $25 head start on the new year",
+   "original": "View past offers",
+   "text": "View past offers"
+  },
+  {
+   "id": "59478b3b74",
+   "where": "p · A $25 head start on the new year",
+   "original": "Each special is available only on its listed date, Central time. Please confirm availability with your lounge.",
+   "text": "Each special is available only on its listed date, Central time. Please confirm availability with your lounge."
+  },
+  {
+   "id": "1e3ed0245e",
+   "where": "h2 · A $25 head start on the new year",
+   "original": "Call a participating lounge",
+   "text": "Call a participating lounge"
+  },
+  {
+   "id": "4ece05c79b",
+   "where": "strong · Call a participating lounge",
+   "original": "Memorial",
+   "text": "Memorial"
+  },
+  {
+   "id": "d0d5e15276",
+   "where": "span · Call a participating lounge",
+   "original": "(713) 955-3747",
+   "text": "(713) 955-3747"
+  },
+  {
+   "id": "720b8f861f",
+   "where": "strong · Call a participating lounge",
+   "original": "West University",
+   "text": "West University"
+  },
+  {
+   "id": "773ad64a45",
+   "where": "span · Call a participating lounge",
+   "original": "(713) 955-3797",
+   "text": "(713) 955-3797"
+  },
+  {
+   "id": "045eb31e0b",
+   "where": "strong · Call a participating lounge",
+   "original": "The Woodlands",
+   "text": "The Woodlands"
+  },
+  {
+   "id": "ac29b9478a",
+   "where": "span · Call a participating lounge",
+   "original": "(281) 343-3747",
+   "text": "(281) 343-3747"
+  },
+  {
+   "id": "598d1d56a9",
+   "where": "strong · Call a participating lounge",
+   "original": "Highland Park",
+   "text": "Highland Park"
+  },
+  {
+   "id": "0912dcc8d7",
+   "where": "span · Call a participating lounge",
+   "original": "(214) 214-3747",
+   "text": "(214) 214-3747"
+  },
+  {
+   "id": "ec0f9fd1f1",
+   "where": "strong · Call a participating lounge",
+   "original": "Fort Worth",
+   "text": "Fort Worth"
+  },
+  {
+   "id": "ac592a26a6",
+   "where": "span · Call a participating lounge",
+   "original": "(682) 747-3747",
+   "text": "(682) 747-3747"
   },
   {
    "id": "8bf527d64a",
-   "where": "a",
+   "where": "a · Call a participating lounge",
    "original": "Home",
    "text": "Home"
   },
   {
    "id": "45e5d6a889",
-   "where": "text",
+   "where": "text · Call a participating lounge",
    "original": "/ Promotions",
    "text": "/ Promotions"
   },
   {
    "id": "bf2875eaba",
-   "where": "p",
+   "where": "p · Call a participating lounge",
    "original": "Monthly Promotions",
    "text": "Monthly Promotions"
   },
   {
    "id": "35feaa5e1f",
-   "where": "span",
+   "where": "span · Call a participating lounge",
    "original": "Deals on the",
    "text": "Deals on the"
   },
   {
    "id": "e67ad78447",
-   "where": "span",
+   "where": "span · Call a participating lounge",
    "original": "services you",
    "text": "services you"
   },
   {
    "id": "3252337915",
-   "where": "span",
+   "where": "span · Call a participating lounge",
    "original": "already love.",
    "text": "already love."
   },
   {
    "id": "10328bfef3",
-   "where": "p",
+   "where": "p · Call a participating lounge",
    "original": "Your go-to treatments, now with even better timing. This month's offers make it easier to stay consistent and feel your best.",
    "text": "Your go-to treatments, now with even better timing. This month's offers make it easier to stay consistent and feel your best."
   },
   {
    "id": "8227416c2c",
-   "where": "a",
+   "where": "a · Call a participating lounge",
    "original": "Book Now",
    "text": "Book Now"
   },
   {
    "id": "e4ec56d061",
-   "where": "a",
+   "where": "a · Call a participating lounge",
    "original": "Send an eGift",
    "text": "Send an eGift"
   },
   {
    "id": "c79b7a4adc",
-   "where": "span",
+   "where": "span · Call a participating lounge",
    "original": "Updated monthly",
    "text": "Updated monthly"
   },
   {
    "id": "e858db728b",
-   "where": "span",
+   "where": "span · Call a participating lounge",
    "original": "Members get first access",
    "text": "Members get first access"
   },
   {
    "id": "1fe9c8abe9",
-   "where": "span",
+   "where": "span · Call a participating lounge",
    "original": "eGift cards available",
    "text": "eGift cards available"
   },
   {
    "id": "7a16e4c4cf",
-   "where": "text",
+   "where": "text · Call a participating lounge",
    "original": "Promos worth calendaring",
    "text": "Promos worth calendaring"
   },
   {
    "id": "0a07ce2fd4",
-   "where": "text",
+   "where": "text · Call a participating lounge",
    "original": "This month",
    "text": "This month"
   },
   {
    "id": "3764da96e4",
-   "where": "h2",
+   "where": "h2 · Call a participating lounge",
    "original": "Offers worth putting on your",
    "text": "Offers worth putting on your"
   },
@@ -212,10 +602,10 @@
    "text": "How the GFE works"
   },
   {
-   "id": "d804b80993",
+   "id": "abcc066c07",
    "where": "p · Good Faith Exam credit",
-   "original": "Promotions vary by location and can't be combined with other offers. Staff can add this month's specials from the content manager.",
-   "text": "Promotions vary by location and can't be combined with other offers. Staff can add this month's specials from the content manager."
+   "original": "Promotions vary by location and can't be combined with other offers.",
+   "text": "Promotions vary by location and can't be combined with other offers."
   },
   {
    "id": "6bb8870c1e",

@@ -3,6 +3,7 @@
 # IV therapy, NAD+, boosters & shots, mobile IV, BTL body contouring · Houston · Dallas · Fort Worth
 import os, time, glob as _glob, re as _re, json as _json
 import copy_layer
+import holidaze
 
 OUT = os.path.join(os.path.dirname(__file__), "docs")
 IMG = "assets/img"
@@ -482,6 +483,7 @@ def header_html(active=""):
         + f'<a href="memberships.html"{" class=is-active" if active == "memberships.html" else ""}>Memberships</a>'
         + f'<a href="packages.html"{" class=is-active" if active == "packages.html" else ""}>Packages</a>'
     )
+    links += '<a href="promotions.html">Promotions</a>'
     menu_links = "".join(
         (f'<a href="{h}" target="_blank" rel="noopener"><span class="idx">{i:02d}</span>{l}</a>' if h.startswith("http")
          else f'<a href="{h}"><span class="idx">{i:02d}</span>{l}</a>')
@@ -489,7 +491,8 @@ def header_html(active=""):
     locs = "".join(f'<a href="{l["slug"]}.html">{l["label"]}</a>' for l in LOCATIONS)
     return f"""
 <div class="util-bar">
-  <span class="util-bar__promo">New client? <a href="book.html">25% off your first IV drip →</a></span>
+  <span class="util-bar__promo" id="hz-banner" hidden><a href="promotions.html#holidaze">12 Days of Holidaze · See the offers →</a></span>
+  <span class="util-bar__promo" id="hz-regular">New client? <a href="book.html">25% off your first IV drip →</a></span>
   <span class="util-bar__promo" style="opacity:.8">Now offering weight-loss therapy · <a href="weight-loss.html">telehealth consults</a></span>
 </div>
 <header class="site-header">
@@ -624,6 +627,7 @@ def footer_html():
     </div>
   </div>
 </footer>
+<script src="assets/js/holidaze.js?v={V}"></script>
 <script src="assets/js/main.js?v={V}"></script>
 <script src="assets/js/chat.js?v={V}" {CHAT_INSTALL} defer></script>
 </body>
@@ -1357,7 +1361,7 @@ packages_body = hero(
 </div></section>
 """ + cta_band('Stay <span class="brush">consistent.</span>', "Packages are sold at every lounge — ask a spa consultant or book online.")
 
-promotions_body = hero(
+promotions_body = holidaze.calendar(LOCATIONS, meevo) + hero(
     "Monthly Promotions", ["Deals on the", "services you", '<span class="brush">already love.</span>'],
     "Your go-to treatments, now with even better timing. This month's offers make it easier to stay consistent and feel your best.",
     img=f"{IMG}/guests-drinks.webp", alt="Two guests enjoying drinks in the ThrIVe lounge", crumb="Promotions", page=True,
@@ -1383,7 +1387,7 @@ def promos_section():
 <section class="section section--tight"><div class="wrap">
   {cards_head("01", "This month", 'Offers worth putting on your <span class="brush">calendar</span>', ("Memberships", "memberships.html"))}
   <div class="price-grid" data-stagger>{cards}{fixed}</div>
-  <p class="form-note reveal" style="margin-top:20px">Promotions vary by location and can't be combined with other offers. Staff can add this month's specials from the content manager.</p>
+  <p class="form-note reveal" style="margin-top:20px">Promotions vary by location and can't be combined with other offers.</p>
 </div></section>
 """
 
@@ -1492,7 +1496,7 @@ book_body = hero(
     img=f"{IMG}/lounge-selfie.jpg", alt="A guest relaxing with her drip in the lounge", crumb="Book Now", page=True,
     actions=[("I'm New — Quick Booking", BOOK_NEW, True), ("I'm a Client — Sign In", LOGIN, False)],
     meta=["No card required", "Booked in under a minute", "Licensed medical staff"], badge="25% off your first IV",
-) + f"""
+) + holidaze.booking(LOCATIONS, meevo) + f"""
 <section class="section section--tight"><div class="wrap">
   {cards_head("01", "Choose your lounge", 'Book at a <span class="brush">location</span>', ("Mobile IV instead", "mobile-iv.html"), "Pick your lounge to see live availability. Booking opens in our secure scheduling portal.")}
   <div class="pillars" data-stagger>{"".join(f'<div class="pillar"><span class="pillar__num">{l["region"]}</span><h3>{l["label"]}</h3><p>{l["addr"]}<br>{l["phone"]}</p><a class="inline-link" href="{meevo(l)}" target="_blank" rel="noopener">Book {l["label"]} →</a></div>' for l in LOCATIONS)}</div>
@@ -1789,7 +1793,7 @@ page("infrared-sauna.html", "Infrared Sauna Therapy — Katy & Clear Lake | ThrI
 page("weight-loss.html", "Weight Loss Injections & Telehealth Consults | ThrIVe Drip Spa", "Medically supervised weight-loss injections with telehealth consults at ThrIVe Drip Spa. Non-surgical, no downtime, weekly injections.", "weight-loss.html", weight_body, og="glp-1.webp")
 page("memberships.html", "Memberships from $95/mo | ThrIVe Drip Spa", "Select $95, Premium $165, Luxe $285 — monthly credits worth more than you pay, usable on any service. Family, student and NAD+ memberships, month to month.", "memberships.html", memberships_body, og="lounge-chairs.webp")
 page("packages.html", "IV Therapy, Shot & NAD+ Packages | ThrIVe Drip Spa", "Buy 4 get 1 free on shots and boosters, NAD+ shot packages and loading doses, and members-only premium drip bundles.", "packages.html", packages_body, og="iv-bags.webp")
-page("promotions.html", "Monthly Promotions | ThrIVe Drip Spa", "This month's offers at ThrIVe Drip Spa — 25% off your first IV, free Benadryl with the Migraine Drip, and more.", "promotions.html", promotions_body, og="guests-drinks.webp")
+page("promotions.html", "Monthly Promotions | ThrIVe Drip Spa", "Find this month’s ThrIVe Drip Spa specials and book a visit at a participating lounge.", "promotions.html", promotions_body, og="guests-drinks.webp")
 page("locations.html", "Locations — Houston, Katy, The Woodlands, Clear Lake, Dallas & Fort Worth | ThrIVe Drip Spa", "Ten ThrIVe Drip Spa lounges across Greater Houston, Dallas and Fort Worth, plus mobile IV. Addresses, hours and booking.", "locations.html", locations_body, og="lounge-interior.webp")
 for l in LOCATIONS:
     page(f'{l["slug"]}.html', f'ThrIVe Drip Spa {l["label"]} — IV Therapy in {l["city"]}, TX', f'IV drips, NAD+, boosters and shots at ThrIVe Drip Spa {l["label"]}, {l["addr"]}. Call {l["phone"]}. {l["blurb"]}', f'{l["slug"]}.html', loc_ld(l) + loc_page(l), og=l["img"])

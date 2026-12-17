@@ -92,14 +92,92 @@
    "text": "25% off your first IV"
   },
   {
+   "id": "8f13c743b9",
+   "where": "h2",
+   "original": "Book a Holidaze visit",
+   "text": "Book a Holidaze visit"
+  },
+  {
+   "id": "8763ed1ffd",
+   "where": "p · Book a Holidaze visit",
+   "original": "Choose your lounge and check the offer date before you book. Mention Holidaze at check-in. For the December 20 gift card offer,",
+   "text": "Choose your lounge and check the offer date before you book. Mention Holidaze at check-in. For the December 20 gift card offer,"
+  },
+  {
+   "id": "7f0b0ebd26",
+   "where": "a · Book a Holidaze visit",
+   "original": "call your lounge",
+   "text": "call your lounge"
+  },
+  {
+   "id": "6c989f66fc",
+   "where": "strong · Book a Holidaze visit",
+   "original": "Memorial",
+   "text": "Memorial"
+  },
+  {
+   "id": "acfc333ed2",
+   "where": "span · Book a Holidaze visit",
+   "original": "Book online →",
+   "text": "Book online →"
+  },
+  {
+   "id": "c71f50fe73",
+   "where": "strong · Book a Holidaze visit",
+   "original": "West University",
+   "text": "West University"
+  },
+  {
+   "id": "ac89e592ef",
+   "where": "span · Book a Holidaze visit",
+   "original": "Book online →",
+   "text": "Book online →"
+  },
+  {
+   "id": "0a8f72f675",
+   "where": "strong · Book a Holidaze visit",
+   "original": "The Woodlands",
+   "text": "The Woodlands"
+  },
+  {
+   "id": "52cffd7344",
+   "where": "span · Book a Holidaze visit",
+   "original": "Book online →",
+   "text": "Book online →"
+  },
+  {
+   "id": "74b1d03564",
+   "where": "strong · Book a Holidaze visit",
+   "original": "Highland Park",
+   "text": "Highland Park"
+  },
+  {
+   "id": "408fdf5732",
+   "where": "span · Book a Holidaze visit",
+   "original": "Book online →",
+   "text": "Book online →"
+  },
+  {
+   "id": "3886003a91",
+   "where": "strong · Book a Holidaze visit",
+   "original": "Fort Worth",
+   "text": "Fort Worth"
+  },
+  {
+   "id": "1cf5438f36",
+   "where": "span · Book a Holidaze visit",
+   "original": "Book online →",
+   "text": "Book online →"
+  },
+  {
    "id": "ff64169a15",
-   "where": "text",
+   "where": "text · Book a Holidaze visit",
    "original": "Choose your lounge",
    "text": "Choose your lounge"
   },
   {
    "id": "77a8104323",
-   "where": "h2",
+   "where": "h2 · Book a Holidaze visit",
    "original": "Book at a",
    "text": "Book at a"
   },
@@ -128,7 +206,7 @@
    "text": "Houston Metro"
   },
   {
-   "id": "6c989f66fc",
+   "id": "5caf9924ff",
    "where": "h3 · Book at a",
    "original": "Memorial",
    "text": "Memorial"
@@ -218,7 +296,7 @@
    "text": "Houston Metro"
   },
   {
-   "id": "c71f50fe73",
+   "id": "a214bc203c",
    "where": "h3 · The Heights",
    "original": "West University",
    "text": "West University"
@@ -308,7 +386,7 @@
    "text": "Greater Houston"
   },
   {
-   "id": "0a8f72f675",
+   "id": "5df15ff89d",
    "where": "h3 · Katy",
    "original": "The Woodlands",
    "text": "The Woodlands"
@@ -368,7 +446,7 @@
    "text": "North Texas"
   },
   {
-   "id": "74b1d03564",
+   "id": "1e5dcdb0ff",
    "where": "h3 · Clear Lake",
    "original": "Highland Park",
    "text": "Highland Park"
@@ -398,7 +476,7 @@
    "text": "North Texas"
   },
   {
-   "id": "3886003a91",
+   "id": "6c3fd30302",
    "where": "h3 · Highland Park",
    "original": "Fort Worth",
    "text": "Fort Worth"
