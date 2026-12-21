@@ -1,0 +1,12 @@
+{
+  "description": "Hosted-form slugs for the website's own forms. The three forms described in content/crm-forms.spec.json DO NOT EXIST in the Wellgentic CRM's Thrive workspace yet -- verified 2026-12-21. Create and publish them there, then paste each form's slug here. While a slug is empty, that form tells the visitor the message is not switched on yet and to call instead; it never pretends the enquiry was sent. Do not guess a slug: the CRM appends a server-generated hash at creation, so an invented slug yields 'form not found' and a misleading 'try again' error.",
+  "contact": {
+    "slug": ""
+  },
+  "franchise": {
+    "slug": ""
+  },
+  "newsletter": {
+    "slug": ""
+  }
+}

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact ThrIVe Drip Spa — 844-820-1713</title>
 <meta name="description" content="Call, email or message ThrIVe Drip Spa. Direct lines for all ten lounges.">
-<meta name="robots" content="noindex, nofollow">
+
 <link rel="canonical" href="https://thrivedripspa.com/contact.html">
 <meta property="og:title" content="Contact ThrIVe Drip Spa — 844-820-1713">
 <meta property="og:description" content="Call, email or message ThrIVe Drip Spa. Direct lines for all ten lounges.">
@@ -25,9 +25,9 @@
 <link rel="preload" href="assets/fonts/Grotters.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="icon" type="image/png" href="assets/img/drop-mark.png">
 <link rel="apple-touch-icon" href="assets/img/drop-mark.png">
-<link rel="stylesheet" href="assets/css/main.css?v=1793727455">
-<!-- Wellgentic tracking and existing GTM load after the visitor’s cookie choice. -->
-<script src="assets/js/tracking.js?v=1793727455"></script>
+<link rel="stylesheet" href="assets/css/main.css?v=1797895825">
+<!-- Wellgentic tracking and existing GTM load unless the visitor declined or the browser sends GPC / Do Not Track. -->
+<script src="assets/js/tracking.js?v=1797895825"></script>
 <script>(function(){try{
   if(sessionStorage.getItem("tds-intro"))document.documentElement.classList.add("no-preloader");
   if(sessionStorage.getItem("tds-util"))document.documentElement.classList.add("no-util");
@@ -118,12 +118,14 @@
       <h2 class="h-display reveal">How can we <span class="brush">help?</span></h2>
       <p class="lede reveal" style="margin-top:24px">Tell us what you're interested in and your preferred lounge. For bookings, the fastest route is online — under a minute, no card needed.</p>
     </div>
-    <div class="intro-grid__right reveal"><form data-wg-ignore="true" class="form-grid form-card" data-demo><div class="field field--full"><input type="text" name="name" id="contact-name" placeholder=" " required><label for="contact-name">Full name</label></div><div class="field"><input type="email" name="email" id="contact-email" placeholder=" " required><label for="contact-email">Email address</label></div><div class="field"><input type="tel" name="phone" id="contact-phone" placeholder=" " required><label for="contact-phone">Phone</label></div>
-      <div class="field"><select name="location" id="contact-loc" aria-label="Preferred location"><option value="">&nbsp;</option><option>Memorial</option><option>Memorial Green</option><option>The Heights</option><option>West University</option><option>Vintage Park</option><option>Katy</option><option>The Woodlands</option><option>Clear Lake</option><option>Highland Park</option><option>Fort Worth</option><option>Mobile / Concierge</option></select><label for="contact-loc">Preferred location</label></div>
-      <div class="field"><select name="interest" id="contact-int" aria-label="What are you interested in?"><option value="">&nbsp;</option><option>IV Drip Therapy</option><option>NAD+</option><option>Boosters or Shots</option><option>Mobile / Concierge IV</option><option>Body Contouring (Emsculpt NEO, EMFACE, EMTONE)</option><option>Weight Loss</option><option>Memberships</option><option>Something else</option></select><label for="contact-int">I'm interested in</label></div>
+    <div class="intro-grid__right reveal"><form data-wg-ignore="true" data-crm-form="contact" data-form-id="contact" data-form-name="Contact form" data-phone="844-820-1713" class="form-grid form-card"><div class="field"><input type="text" name="firstName" id="contact-firstName" placeholder=" " autocomplete="given-name" maxlength="100" required><label for="contact-firstName">First name</label></div><div class="field"><input type="text" name="lastName" id="contact-lastName" placeholder=" " autocomplete="family-name" maxlength="100" required><label for="contact-lastName">Last name</label></div><div class="field"><input type="email" name="email" id="contact-email" placeholder=" " autocomplete="email" maxlength="255" required><label for="contact-email">Email address</label></div><div class="field"><input type="tel" name="phone" id="contact-phone" placeholder=" " autocomplete="tel" maxlength="40" required><label for="contact-phone">Phone</label></div>
+      <div class="field"><select name="location" id="contact-loc" aria-label="Preferred location" required><option value="">&nbsp;</option><option value="Memorial">Memorial</option><option value="Memorial Green">Memorial Green</option><option value="The Heights">The Heights</option><option value="West University">West University</option><option value="Vintage Park">Vintage Park</option><option value="Katy">Katy</option><option value="The Woodlands">The Woodlands</option><option value="Clear Lake">Clear Lake</option><option value="Highland Park">Highland Park</option><option value="Fort Worth">Fort Worth</option><option value="Mobile / Concierge">Mobile / Concierge</option></select><label for="contact-loc">Preferred location</label></div>
+      <div class="field"><select name="interest" id="contact-int" aria-label="I'm interested in"><option value="">&nbsp;</option><option value="IV Drip Therapy">IV Drip Therapy</option><option value="NAD+">NAD+</option><option value="Boosters or Shots">Boosters or Shots</option><option value="Mobile / Concierge IV">Mobile / Concierge IV</option><option value="Body Contouring (Emsculpt NEO, EMFACE, EMTONE)">Body Contouring (Emsculpt NEO, EMFACE, EMTONE)</option><option value="Weight Loss">Weight Loss</option><option value="Memberships">Memberships</option><option value="Something else">Something else</option></select><label for="contact-int">I'm interested in</label></div>
       
-      <div class="field field--full"><textarea name="message" id="contact-msg" rows="3" placeholder=" "></textarea><label for="contact-msg">Message (optional)</label></div>
+      <div class="field field--full"><textarea name="message" id="contact-msg" rows="3" placeholder=" " maxlength="1500"></textarea><label for="contact-msg">Message (optional)</label></div>
+      <div class="hp" aria-hidden="true"><label>Company website <input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
       <button class="btn btn--solid field--full" type="submit">Send Request <span class="arr">→</span></button>
+      <p class="form-status field--full" role="status" aria-live="polite" hidden></p>
     </form><p class="form-note">We'll reply by text or email within one business day. By submitting you agree to receive messages from ThrIVe Drip Spa; reply STOP to opt out.</p></div>
   </div></div>
 </section>
@@ -196,10 +198,13 @@
         <a href="https://na1.meevo.com/EgiftApp/location/search?tenantId=200296" target="_blank" rel="noopener">Send an eGift card</a>
         <a href="https://na1.meevo.com/CustomerPortal/login?tenantId=200296" target="_blank" rel="noopener">Member login</a>
         <a href="contact.html">Contact us</a>
-        <form data-wg-ignore="true" class="news-form" data-demo>
-          <input type="email" placeholder="Join our newsletter" aria-label="Email address" required>
+        <form data-wg-ignore="true" data-crm-form="newsletter" data-form-id="newsletter" data-form-name="Newsletter signup" data-phone="844-820-1713" class="news-form">
+          <input type="email" name="email" placeholder="Join our newsletter" aria-label="Email address" autocomplete="email" maxlength="255" required>
+          <div class="hp" aria-hidden="true"><label>Company website <input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
           <button type="submit">Join</button>
         </form>
+        <p class="form-status" role="status" aria-live="polite" hidden></p>
+        <p class="news-form__note">By joining you agree to receive emails from ThrIVe Drip Spa. Unsubscribe any time.</p>
       </div>
     </div>
   </div>
@@ -218,8 +223,9 @@
     </div>
   </div>
 </footer>
-<script src="assets/js/main.js?v=1793727455"></script>
-<script src="assets/js/chat.js?v=1793727455" data-agent-id="135" data-website-key="abs_09d95b9e433a2f1f4e776d29092397e2015b8ce54b1f71af0cec521ea6b32cd8" defer></script>
+<script src="assets/js/main.js?v=1797895825"></script>
+<script src="assets/js/forms.js?v=1797895825" defer></script>
+<script src="assets/js/chat.js?v=1797895825" data-agent-id="135" data-website-key="abs_09d95b9e433a2f1f4e776d29092397e2015b8ce54b1f71af0cec521ea6b32cd8" defer></script>
 </body>
 </html>
 <!--/copy-->
