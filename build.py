@@ -1575,6 +1575,18 @@ locations_body = hero(
     + cta_band('See you in the <span class="brush">lounge.</span>', "Book at any of our ten locations in under a minute.")
 
 
+# Instagram handles that belong to ThrIVe as a brand, not to one lounge.
+CORPORATE_IG = {"thethrivedripspa", "thrivedripspa"}
+
+
+def _lounge_own_ig(l):
+    """True when this Instagram handle identifies this lounge and no other."""
+    ig = l.get("ig")
+    if not ig or ig in CORPORATE_IG:
+        return False
+    return sum(1 for other in LOCATIONS if other.get("ig") == ig) == 1
+
+
 def loc_ld(l):
     """LocalBusiness (MedicalSpa) structured data — address, phone, hours, Meevo booking."""
     street, citypart = (l["addr"].rsplit(",", 2)[0], l["addr"])
@@ -1590,6 +1602,16 @@ def loc_ld(l):
                     "addressLocality": l["city"], "addressRegion": "TX",
                     "postalCode": zipm.group(1) if zipm else "", "addressCountry": "US"},
         "hasMap": l["maps"],
+        # sameAs ties this page to the lounge's own Google Business Profile. The
+        # Maps link is the explicit page-to-listing signal Google uses to match a
+        # location page with the listing that serves local packs.
+        #
+        # sameAs asserts *same entity*, so a profile is only listed when it
+        # identifies this one lounge. The corporate Instagram, and any handle two
+        # lounges share, would tell Google those lounges are the same place --
+        # the opposite of what these pages need.
+        "sameAs": [l["maps"]] + ([f"https://www.instagram.com/{l['ig']}/"] if _lounge_own_ig(l) else []),
+        "areaServed": [{"@type": "City", "name": l["city"]}, {"@type": "AdministrativeArea", "name": l["region"]}],
         "openingHours": [f"{d} {h}" for d, h in l["hours"]],
         "parentOrganization": {"@type": "Organization", "name": "ThrIVe Drip Spa", "url": CANON},
     }) + "</script>"
